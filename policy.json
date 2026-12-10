@@ -1,0 +1,24 @@
+{
+  "common_tasks": [
+    "Complete employee registration.",
+    "Read the company introduction and workplace guidelines.",
+    "Review information security and data privacy policies."
+  ],
+  "roles": {
+    "Software Developer": [
+      "Review the approved software development workflow.",
+      "Read the coding and code-review guidelines.",
+      "Attend the technical team orientation."
+    ],
+    "HR Executive": [
+      "Review the employee records procedure.",
+      "Read the recruitment and onboarding guidelines.",
+      "Attend the HR team orientation."
+    ],
+    "Marketing Executive": [
+      "Review the brand and communication guidelines.",
+      "Understand the marketing campaign approval process.",
+      "Attend the marketing team orientation."
+    ]
+  }
+}
