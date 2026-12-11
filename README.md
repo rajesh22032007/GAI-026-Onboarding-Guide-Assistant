@@ -5,6 +5,8 @@ A beginner-friendly Streamlit prototype that creates role-specific onboarding ch
 ## Important
 This starter version uses a deterministic local mock generator. It does **not** connect to a live generative-AI model or an external company system.
 
+## 🚀 live app link 
+https://gai-026-app-guide-assistant-ayxrros6vbdan25wztck5o.streamlit.app/
 ## Run on Windows
 1. Install Python.
 2. Open this folder in VS Code.
