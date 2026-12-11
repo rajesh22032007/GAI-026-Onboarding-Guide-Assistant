@@ -11,6 +11,9 @@ department = st.text_input("Department", value="Technology")
 joining_date = st.date_input("Joining date")
 
 if st.button("Generate checklist"):
+    if not department.strip():
+        st.warning("Department cannot be empty.")
+        st.stop()
     result = generate_checklist(role, department, str(joining_date))
     st.subheader("Your onboarding checklist")
     st.write(f"**Role:** {result['role']}")
